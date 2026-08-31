@@ -3,7 +3,9 @@ package observer;
 /**
  * The subject role of the design pattern.
  * So anything that observers can register with.
- * In oreder to be notified of stock price changes must implent this interface.
+ * In order to be notified of stock price changes must implent this interface.
+ * 
+ * @author Muhammad Yaqub
  */
 public interface Subject {
 

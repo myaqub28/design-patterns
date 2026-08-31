@@ -2,6 +2,8 @@ package observer;
 
 /**
  * A trading app observer that only cares about TECHNOLOGY stocks
+ * 
+ * @author Muhammad Yaqub
  */
 public class TechTradingApp extends Observer {
 

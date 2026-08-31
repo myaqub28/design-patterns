@@ -2,6 +2,8 @@ package observer;
 
 /**
  * Represents a single stock being tracked by the stock market publisher
+ * 
+ * @author Muhammad Yaqub
  */
 public class Stock {
     private String symbol;

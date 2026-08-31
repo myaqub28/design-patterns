@@ -2,6 +2,8 @@ package observer;
 
 /**
  * A trading app observer that only cares about FINANCE stocks
+ * 
+ * @author Muhammad Yaqub
  */
 public class FinanceTradingApp extends Observer {
 
