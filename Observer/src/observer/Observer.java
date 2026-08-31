@@ -6,6 +6,8 @@ package observer;
  * An observer only needs to tell this class which sector it cares about
  * and which color to print itself in
  * all of the update and printing logic is here
+ * 
+ * @author Muhammad Yaqub
  */
 public abstract class Observer {
 
@@ -26,6 +28,7 @@ public abstract class Observer {
         this.sector = sector;
         this.color = color;
         publisher.registerObserver(this);
+        System.out.println(name + " is monitoring the market.");
     }
 
     /**
