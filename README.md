@@ -1,6 +1,6 @@
 # Java Design Patterns
 
-A collection of Java implementations created while studying common object-oriented design patterns. Each folder contains a separate coursework example.
+A collection of Java implementations created while studying object-oriented design patterns. Each folder contains a separate coursework example.
 
 ## Patterns Included
 
